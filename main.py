@@ -23,6 +23,8 @@ def validate(line: str) -> None:
         raise SystemExit("entry is empty or only white space")
     if "\n" in line or "\r" in line:
         raise SystemExit("entry must be a single line")
+    if line != line.strip():
+        raise SystemExit("entry must not start or end with white space")
     if len(line) > MAX_CHARS:
         raise SystemExit(f"entry is {len(line)} characters, over {MAX_CHARS}")
 
