@@ -1,0 +1,1 @@
+In case the world says hello back, I added a 400-line config so this agent never has to improvise a personality.
